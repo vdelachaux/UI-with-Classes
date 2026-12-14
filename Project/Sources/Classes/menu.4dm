@@ -183,7 +183,7 @@ Function append($item; $param; $mark; $afterItem : Integer) : cs:C1710.menu
 					// 👍 let 4D do the work
 					
 					//______________________________________________________
-				: (Position:C15(Char:C90(1); $item)=1)
+				: (Position:C15(Char:C90(1); $item; *)=1)
 					
 					// 😱 The "Get localized string" command does not like it at all.
 					

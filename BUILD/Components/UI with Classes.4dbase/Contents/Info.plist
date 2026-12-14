@@ -5,7 +5,7 @@
     <key>NSHumanReadableCopyright</key>
     <string>©2026</string>
     <key>CFBundleVersion</key>
-    <string>21</string>
+    <string>24</string>
     <key>CFBundleDisplayName</key>
     <string>UI with classes</string>
     <key>CFBundleShortVersionString</key>
@@ -13,7 +13,7 @@
     <key>CFBundleGetInfoString</key>
     <string>21.2</string>
     <key>CFBundleLongVersionString</key>
-    <string>21.2 (21)</string>
+    <string>21.2 (23)</string>
     <key>CFBundleName</key>
     <string>UI with Classes</string>
   </dict>

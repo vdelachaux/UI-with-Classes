@@ -213,14 +213,14 @@ Function get rect() : cs:C1710.rect
 	var $o : Object:=This:C1470.getCoordinates()
 	
 	return cs:C1710.rect.new($o.right-$o.left; $o.bottom-$o.top)
-
+	
 	// <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <== <==
 Function get dimensions() : cs:C1710.dimensions
 	
 	var $o : Object:=This:C1470.getCoordinates()
 	
 	return cs:C1710.dimensions.new($o.right-$o.left; $o.bottom-$o.top)
-
+	
 	// ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==> ==>
 Function set rect($rect : Object)
 	
@@ -254,7 +254,7 @@ Function setRect($width : Integer; $height : Integer) : cs:C1710.static
 	
 	OBJECT SET COORDINATES:C1248(*; This:C1470.name; $o.left; $o.top; $o.right; $o.bottom)
 	This:C1470.updateCoordinates($o.left; $o.top; $o.right; $o.bottom)
-
+	
 	// === === === === === === === === === === === === === === === === === === === === === === === === === ===
 Function set dimensions($dimensions : Object)
 	
@@ -273,7 +273,7 @@ Function set dimensions($dimensions : Object)
 	
 	OBJECT SET COORDINATES:C1248(*; This:C1470.name; $o.left; $o.top; $o.right; $o.bottom)
 	This:C1470.updateCoordinates($o.left; $o.top; $o.right; $o.bottom)
-
+	
 	// === === === === === === === === === === === === === === === === === === === === === === === === === ===
 Function setDimensions($width : Integer; $height : Integer) : cs:C1710.static
 	
@@ -368,8 +368,8 @@ Function bestSize($alignment; $minWidth : Integer; $maxWidth : Integer) : cs:C17
 			
 			$o:=OB Copy:C1225($alignment)
 			$o.alignment:=$o.alignment ? $o.alignment : Align left:K42:2
-				$o.horizontalPadding:=$o.horizontalPadding || 0
-				$o.verticalPadding:=$o.verticalPadding || 0
+			$o.horizontalPadding:=$o.horizontalPadding || 0
+			$o.verticalPadding:=$o.verticalPadding || 0
 			
 		Else 
 			
@@ -1376,6 +1376,10 @@ Function _getLocalizeString($resname : Text) : Text
 		
 		$resname:=Delete string:C232($resname; 1; 7)
 		
+	Else 
+		
+		return $resname
+		
 	End if 
 	
 	//%W-533.1
@@ -1394,5 +1398,3 @@ Function _getLocalizeString($resname : Text) : Text
 		
 	End if 
 	//%W+533.1
-	
-	

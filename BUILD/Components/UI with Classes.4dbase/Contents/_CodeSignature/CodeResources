@@ -4,6 +4,10 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Resources/InfoPlist.strings</key>
+		<data>
+		5wMSO2gZuJT6Vkc5WjIvaR2yqRQ=
+		</data>
 		<key>Resources/en.lproj/syntaxEN.json</key>
 		<dict>
 			<key>hash</key>
@@ -673,11 +677,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			jCjYMJJFWOf7zxFgRuqzcRJivTw=
+			1JWrSTV78fiiomq1VyJpItyWRA8=
 			</data>
 			<key>hash2</key>
 			<data>
-			6zyWW5rpPA8N9/ErAl0ROu/wB2JK8/kpskaJi0iRkGo=
+			sdCQPvU3u3p1zczjsmEvPEaNQ9YIvOYtmZBf0iOU8kc=
+			</data>
+		</dict>
+		<key>Resources/InfoPlist.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			5wMSO2gZuJT6Vkc5WjIvaR2yqRQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			8+8MoUVvcn4Y0LD7iOZdXqzvSKzV7KlDo+nBdzOvFWg=
 			</data>
 		</dict>
 		<key>Resources/en.lproj/syntaxEN.json</key>
@@ -708,10 +723,10 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			tcYN6Ie5+0/2t8ui8BG5B5n/SoQ=
+			wP4lgHU2mXynkDNxjnfEzCSdy6M=
 			</data>
 			<key>requirement</key>
-			<string>identifier "UI with Classes.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
+			<string>identifier "UI with Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 	</dict>
 	<key>rules</key>
